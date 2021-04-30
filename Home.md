@@ -26,7 +26,7 @@ Describe the capabilities of Microsoft identity and access management solutions 
 Describe the capabilities of Microsoft security solutions (30-35%)
 Describe the capabilities of Microsoft compliance solutions (25-30%)
 
-Download exam skills outline
+Download exam skills outline - https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE4Mr81
 
 This is Beta Exam Prep Page - Beta ending on Mar 15, 2021
 
